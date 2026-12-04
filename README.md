@@ -32,7 +32,7 @@ import cv2
 import matplotlib.pyplot as plt
 
 # Read image in grayscale
-img = cv2.imread('new.png', cv2.IMREAD_GRAYSCALE)
+img = cv2.imread('abinayaaaa.jpg', cv2.IMREAD_GRAYSCALE)
 
 # Apply Gaussian Blur
 blurred = cv2.GaussianBlur(img, (5, 5), 0)
